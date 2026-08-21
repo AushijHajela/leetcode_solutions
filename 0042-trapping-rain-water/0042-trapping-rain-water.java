@@ -10,31 +10,22 @@ class Solution {
 
         while(left<right)
         {
-            if(height[left]<=height[right])
+            leftmax=Math.max(leftmax,height[left]);
+            rightmax=Math.max(rightmax,height[right]);
+
+            if(leftmax<rightmax)
             {
-                if(height[left]>=leftmax)
-                {
-                    leftmax=height[left];
-                }
-                else
-                {
-                    water+=leftmax-height[left];
-                }
+                water+=leftmax-height[left];
                 left++;
             }
-            if(height[right]<=height[left])
+            else
             {
-                if(height[right]>=rightmax)
-                {
-                    rightmax=height[right];
-                }
-                else
-                {
-                    water+=rightmax-height[right];
-                }
+                water+=rightmax-height[right];
                 right--;
             }
         }
         return water;
     }
+
+
 }
