@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/AushijHajela/leetcode_solutions/tree/main/0001-two-sum/) | Easy |
 | [0042-trapping-rain-water](https://github.com/AushijHajela/leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/AushijHajela/leetcode_solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0496-next-greater-element-i](https://github.com/AushijHajela/leetcode_solutions/tree/main/0496-next-greater-element-i/) | Easy |
@@ -16,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/AushijHajela/leetcode_solutions/tree/main/0001-two-sum/) | Easy |
 | [0496-next-greater-element-i](https://github.com/AushijHajela/leetcode_solutions/tree/main/0496-next-greater-element-i/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
