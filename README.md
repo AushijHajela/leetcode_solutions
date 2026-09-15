@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AushijHajela/leetcode_solutions/tree/main/0001-two-sum/) | Easy |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/AushijHajela/leetcode_solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0042-trapping-rain-water](https://github.com/AushijHajela/leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/AushijHajela/leetcode_solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/AushijHajela/leetcode_solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -48,6 +49,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/AushijHajela/leetcode_solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0042-trapping-rain-water](https://github.com/AushijHajela/leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0189-rotate-array](https://github.com/AushijHajela/leetcode_solutions/tree/main/0189-rotate-array/) | Medium |
 | [0344-reverse-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/0344-reverse-string/) | Easy |
