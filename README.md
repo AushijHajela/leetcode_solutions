@@ -62,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/AushijHajela/leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/AushijHajela/leetcode_solutions/tree/main/0053-maximum-subarray/) | Medium |
+| [0509-fibonacci-number](https://github.com/AushijHajela/leetcode_solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -98,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0029-divide-two-integers](https://github.com/AushijHajela/leetcode_solutions/tree/main/0029-divide-two-integers/) | Medium |
 | [0189-rotate-array](https://github.com/AushijHajela/leetcode_solutions/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/AushijHajela/leetcode_solutions/tree/main/0231-power-of-two/) | Easy |
+| [0509-fibonacci-number](https://github.com/AushijHajela/leetcode_solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -125,4 +127,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/AushijHajela/leetcode_solutions/tree/main/0231-power-of-two/) | Easy |
+| [0509-fibonacci-number](https://github.com/AushijHajela/leetcode_solutions/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/AushijHajela/leetcode_solutions/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
