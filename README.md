@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/AushijHajela/leetcode_solutions/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AushijHajela/leetcode_solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0042-trapping-rain-water](https://github.com/AushijHajela/leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0046-permutations](https://github.com/AushijHajela/leetcode_solutions/tree/main/0046-permutations/) | Medium |
 | [0053-maximum-subarray](https://github.com/AushijHajela/leetcode_solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0078-subsets](https://github.com/AushijHajela/leetcode_solutions/tree/main/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/AushijHajela/leetcode_solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -139,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0046-permutations](https://github.com/AushijHajela/leetcode_solutions/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/AushijHajela/leetcode_solutions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0090-subsets-ii/) | Medium |
 <!---LeetCode Topics End-->
