@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AushijHajela/leetcode_solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0042-trapping-rain-water](https://github.com/AushijHajela/leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/AushijHajela/leetcode_solutions/tree/main/0053-maximum-subarray/) | Medium |
+| [0078-subsets](https://github.com/AushijHajela/leetcode_solutions/tree/main/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/AushijHajela/leetcode_solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0189-rotate-array](https://github.com/AushijHajela/leetcode_solutions/tree/main/0189-rotate-array/) | Medium |
 | [0414-third-maximum-number](https://github.com/AushijHajela/leetcode_solutions/tree/main/0414-third-maximum-number/) | Easy |
@@ -121,6 +122,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/AushijHajela/leetcode_solutions/tree/main/0029-divide-two-integers/) | Medium |
+| [0078-subsets](https://github.com/AushijHajela/leetcode_solutions/tree/main/0078-subsets/) | Medium |
 | [0231-power-of-two](https://github.com/AushijHajela/leetcode_solutions/tree/main/0231-power-of-two/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/AushijHajela/leetcode_solutions/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 ## Recursion
@@ -132,4 +134,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/AushijHajela/leetcode_solutions/tree/main/0509-fibonacci-number/) | Easy |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0078-subsets](https://github.com/AushijHajela/leetcode_solutions/tree/main/0078-subsets/) | Medium |
 <!---LeetCode Topics End-->
