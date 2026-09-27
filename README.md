@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/AushijHajela/leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/AushijHajela/leetcode_solutions/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0047-permutations-ii/) | Medium |
+| [0051-n-queens](https://github.com/AushijHajela/leetcode_solutions/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/AushijHajela/leetcode_solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0078-subsets](https://github.com/AushijHajela/leetcode_solutions/tree/main/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/AushijHajela/leetcode_solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -153,6 +154,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0046-permutations](https://github.com/AushijHajela/leetcode_solutions/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0047-permutations-ii/) | Medium |
+| [0051-n-queens](https://github.com/AushijHajela/leetcode_solutions/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/AushijHajela/leetcode_solutions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0784-letter-case-permutation](https://github.com/AushijHajela/leetcode_solutions/tree/main/0784-letter-case-permutation/) | Medium |
@@ -164,4 +166,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/AushijHajela/leetcode_solutions/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/AushijHajela/leetcode_solutions/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
