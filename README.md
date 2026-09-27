@@ -41,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0735-asteroid-collision](https://github.com/AushijHajela/leetcode_solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/AushijHajela/leetcode_solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0901-online-stock-span](https://github.com/AushijHajela/leetcode_solutions/tree/main/0901-online-stock-span/) | Medium |
+| [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/AushijHajela/leetcode_solutions/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/AushijHajela/leetcode_solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Monotonic Stack
@@ -78,6 +79,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0387-first-unique-character-in-a-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0402-remove-k-digits](https://github.com/AushijHajela/leetcode_solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0567-permutation-in-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/AushijHajela/leetcode_solutions/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -153,4 +155,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0567-permutation-in-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/0567-permutation-in-string/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/AushijHajela/leetcode_solutions/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 <!---LeetCode Topics End-->
