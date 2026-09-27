@@ -79,6 +79,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0387-first-unique-character-in-a-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0402-remove-k-digits](https://github.com/AushijHajela/leetcode_solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0567-permutation-in-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [0784-letter-case-permutation](https://github.com/AushijHajela/leetcode_solutions/tree/main/0784-letter-case-permutation/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/AushijHajela/leetcode_solutions/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/AushijHajela/leetcode_solutions/tree/main/2546-apply-bitwise-operations-to-make-strings-equal/) | Medium |
@@ -135,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0078-subsets](https://github.com/AushijHajela/leetcode_solutions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0231-power-of-two](https://github.com/AushijHajela/leetcode_solutions/tree/main/0231-power-of-two/) | Easy |
+| [0784-letter-case-permutation](https://github.com/AushijHajela/leetcode_solutions/tree/main/0784-letter-case-permutation/) | Medium |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/AushijHajela/leetcode_solutions/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/AushijHajela/leetcode_solutions/tree/main/2546-apply-bitwise-operations-to-make-strings-equal/) | Medium |
 ## Recursion
@@ -153,6 +155,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0047-permutations-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0047-permutations-ii/) | Medium |
 | [0078-subsets](https://github.com/AushijHajela/leetcode_solutions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0090-subsets-ii/) | Medium |
+| [0784-letter-case-permutation](https://github.com/AushijHajela/leetcode_solutions/tree/main/0784-letter-case-permutation/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
