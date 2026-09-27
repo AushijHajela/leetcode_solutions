@@ -81,6 +81,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0567-permutation-in-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/AushijHajela/leetcode_solutions/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/AushijHajela/leetcode_solutions/tree/main/2546-apply-bitwise-operations-to-make-strings-equal/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -135,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0090-subsets-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0231-power-of-two](https://github.com/AushijHajela/leetcode_solutions/tree/main/0231-power-of-two/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/AushijHajela/leetcode_solutions/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
+| [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/AushijHajela/leetcode_solutions/tree/main/2546-apply-bitwise-operations-to-make-strings-equal/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
