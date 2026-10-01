@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AushijHajela/leetcode_solutions/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AushijHajela/leetcode_solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0037-sudoku-solver](https://github.com/AushijHajela/leetcode_solutions/tree/main/0037-sudoku-solver/) | Hard |
 | [0042-trapping-rain-water](https://github.com/AushijHajela/leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/AushijHajela/leetcode_solutions/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0047-permutations-ii/) | Medium |
@@ -27,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AushijHajela/leetcode_solutions/tree/main/0001-two-sum/) | Easy |
+| [0037-sudoku-solver](https://github.com/AushijHajela/leetcode_solutions/tree/main/0037-sudoku-solver/) | Hard |
 | [0242-valid-anagram](https://github.com/AushijHajela/leetcode_solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/AushijHajela/leetcode_solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0496-next-greater-element-i](https://github.com/AushijHajela/leetcode_solutions/tree/main/0496-next-greater-element-i/) | Easy |
@@ -152,6 +154,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/AushijHajela/leetcode_solutions/tree/main/0037-sudoku-solver/) | Hard |
 | [0046-permutations](https://github.com/AushijHajela/leetcode_solutions/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0047-permutations-ii/) | Medium |
 | [0051-n-queens](https://github.com/AushijHajela/leetcode_solutions/tree/main/0051-n-queens/) | Hard |
@@ -169,5 +172,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/AushijHajela/leetcode_solutions/tree/main/0037-sudoku-solver/) | Hard |
 | [0051-n-queens](https://github.com/AushijHajela/leetcode_solutions/tree/main/0051-n-queens/) | Hard |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0037-sudoku-solver](https://github.com/AushijHajela/leetcode_solutions/tree/main/0037-sudoku-solver/) | Hard |
+## Dancing Links
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0037-sudoku-solver](https://github.com/AushijHajela/leetcode_solutions/tree/main/0037-sudoku-solver/) | Hard |
 <!---LeetCode Topics End-->
