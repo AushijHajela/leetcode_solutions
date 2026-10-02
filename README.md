@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AushijHajela/leetcode_solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0037-sudoku-solver](https://github.com/AushijHajela/leetcode_solutions/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/AushijHajela/leetcode_solutions/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0042-trapping-rain-water](https://github.com/AushijHajela/leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/AushijHajela/leetcode_solutions/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0047-permutations-ii/) | Medium |
@@ -157,6 +158,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/AushijHajela/leetcode_solutions/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/AushijHajela/leetcode_solutions/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/AushijHajela/leetcode_solutions/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/AushijHajela/leetcode_solutions/tree/main/0047-permutations-ii/) | Medium |
 | [0051-n-queens](https://github.com/AushijHajela/leetcode_solutions/tree/main/0051-n-queens/) | Hard |
